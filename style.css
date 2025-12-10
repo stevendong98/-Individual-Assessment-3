@@ -1,0 +1,12 @@
+body{font-family: Arial, "Helvetica Neue", Helvetica; margin:20px; color:#222;}
+header h1{margin:0 0 12px 0;}
+.input-area{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;}
+.input-area input{padding:8px;border:1px solid #ccc;border-radius:6px;min-width:160px;}
+.input-area button{padding:8px 12px;border-radius:6px;border:none;cursor:pointer;background:#1976d2;color:#fff;}
+.columns{display:flex;gap:16px;}
+.col{flex:1;background:#f5f7fa;padding:12px;border-radius:8px;min-height:320px;}
+.col h2{margin-top:0;text-align:center;}
+.order{background:#fff;padding:8px;border-radius:6px;margin:8px 0;border:1px solid #e0e0e0;}
+.order p{margin:4px 0;font-size:14px;}
+.order .meta{font-size:12px;color:#666;}
+.order button{margin-top:6px;padding:6px 8px;border-radius:6px;border:none;cursor:pointer;}

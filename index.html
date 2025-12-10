@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Live Order Board</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Restaurant Live Order Board</h1>
+  </header>
+
+  <section class="input-area">
+    <input id="name" placeholder="Customer Name" />
+    <input id="item" placeholder="Item Summary" />
+    <input id="notes" placeholder="Notes (optional)" />
+    <button id="addBtn">Add Order</button>
+  </section>
+
+  <section class="columns">
+    <div class="col" id="new"><h2>New</h2></div>
+    <div class="col" id="preparing"><h2>Preparing</h2></div>
+    <div class="col" id="ready"><h2>Ready</h2></div>
+    <div class="col" id="collected"><h2>Collected</h2></div>
+  </section>
+
+  <!-- Firebase compat version (easier to use) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
